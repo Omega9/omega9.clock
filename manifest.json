@@ -1,0 +1,8 @@
+{
+  "id": "omega9.clock",
+  "type": "widget",
+  "title": "Clock",
+  "description": "The time and date, with a calendar, alarms and timers",
+  "version": 1,
+  "released": "2026-12-24"
+}
